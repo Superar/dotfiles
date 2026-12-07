@@ -128,6 +128,12 @@ options snd-hda-intel model=dell-headset-multi
 git config --global core.editor "nvim"
 ```
 
+- If typst fails to install with `cargo`, make sure to have OpenSSL's dev packages installed:
+
+```
+sudo apt install libssl-dev pkg-config
+```
+
 ## Where to install things
 
 - Tarball: Extract to `/opt/`, then link:
